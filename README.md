@@ -117,9 +117,9 @@ Building energy use **in kWh and in reais**, with the building drawn window by w
 Updated every day by a [GitHub Action](.github/workflows/recent-activity.yml).
 
 <!-- recent-activity:start -->
+- [**telaviva**](https://github.com/higorxyz/telaviva) · Movies and TV with where-to-watch in Brazil, episode tracking and a watchlist that works offline. Next.js + PostgreSQL. · `TypeScript` · last push Nov 30, 2026 · [live](https://telaviva.vercel.app)
 - [**portfolio**](https://github.com/higorxyz/portfolio) · My portfolio: project case studies, a CleverBudget API playground and a resume viewer. React + Vite. · `JavaScript` · last push Nov 29, 2026 · [live](https://higorxyz.vercel.app)
 - [**ecoTrack**](https://github.com/higorxyz/ecoTrack) · Building energy use in kWh and in reais, with a demo that needs no sign-up. React, Firebase and Chart.js. · `JavaScript` · last push Nov 28, 2026 · [live](https://ecotrack1.vercel.app)
-- [**telaviva**](https://github.com/higorxyz/telaviva) · Movies and TV with where-to-watch in Brazil, episode tracking and a watchlist that works offline. Next.js + PostgreSQL. · `TypeScript` · last push Nov 27, 2026 · [live](https://telaviva.vercel.app)
 - [**AlertaSP**](https://github.com/higorxyz/AlertaSP) · Flood alerts on your daily route, with an LLM that explains incidents without receiving personal data. ASP.NET Core 9. · `C#` · last push Nov 18, 2026
 - [**fordCyber**](https://github.com/higorxyz/fordCyber) · Ford Vision: web platform and API with authentication, authorization, auditing and a DevSecOps pipeline. Next.js + PostgreSQL. · `TypeScript` · last push Sep 28, 2026 · [live](https://fordvision-cyber.vercel.app)
 <!-- recent-activity:end -->
