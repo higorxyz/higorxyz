@@ -117,11 +117,11 @@ Building energy use **in kWh and in reais**, with the building drawn window by w
 Updated every day by a [GitHub Action](.github/workflows/recent-activity.yml).
 
 <!-- recent-activity:start -->
-- [**portfolio**](https://github.com/higorxyz/portfolio) · `JavaScript` · last push Nov 29, 2026 · [live](https://higorxyz.vercel.app)
-- [**ecoTrack**](https://github.com/higorxyz/ecoTrack) · `JavaScript` · last push Nov 28, 2026 · [live](https://ecotrack1.vercel.app)
-- [**telaviva**](https://github.com/higorxyz/telaviva) · `TypeScript` · last push Nov 27, 2026 · [live](https://telaviva.vercel.app)
-- [**AlertaSP**](https://github.com/higorxyz/AlertaSP) · `C#` · last push Nov 18, 2026
-- [**fordCyber**](https://github.com/higorxyz/fordCyber) · `TypeScript` · last push Sep 28, 2026 · [live](https://fordvision-cyber.vercel.app)
+- [**portfolio**](https://github.com/higorxyz/portfolio) · Meu portfólio: estudos de caso dos projetos, playground da CleverBudget e visualizador de currículo. React + Vite. · `JavaScript` · last push Nov 29, 2026 · [live](https://higorxyz.vercel.app)
+- [**ecoTrack**](https://github.com/higorxyz/ecoTrack) · Consumo de energia do condomínio em kWh e em reais, com demonstração sem cadastro. React, Firebase e Chart.js. · `JavaScript` · last push Nov 28, 2026 · [live](https://ecotrack1.vercel.app)
+- [**telaviva**](https://github.com/higorxyz/telaviva) · Filmes e séries com onde assistir no Brasil, acompanhamento de episódios e lista que funciona offline. Next.js + PostgreSQL. · `TypeScript` · last push Nov 27, 2026 · [live](https://telaviva.vercel.app)
+- [**AlertaSP**](https://github.com/higorxyz/AlertaSP) · Alertas de alagamento no trajeto diário, com um LLM que explica incidentes sem receber dados pessoais. ASP.NET Core 9. · `C#` · last push Nov 18, 2026
+- [**fordCyber**](https://github.com/higorxyz/fordCyber) · Ford Vision: plataforma web e API com autenticação, autorização, auditoria e pipeline DevSecOps. Next.js + PostgreSQL. · `TypeScript` · last push Sep 28, 2026 · [live](https://fordvision-cyber.vercel.app)
 <!-- recent-activity:end -->
 
 ---
