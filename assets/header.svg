@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Higor Batista</title>
+  <desc id="desc">Software Engineering @ FIAP · 2024–2027. Software Engineering Student. Web apps &amp; REST APIs. Going deeper into AI &amp; ML. OPEN TO INTERNSHIP / JUNIOR ROLES.</desc>
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    .pulse { animation: pulse 2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .wire { stroke-dasharray: 10 230; animation: run 1.8s linear infinite; }
+    .lit { opacity: 0; animation: lit 1.8s ease-in-out infinite; }
+    .scan { stroke-dasharray: 160 1200; animation: scan 6s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+    @keyframes run { from { stroke-dashoffset: 240; } to { stroke-dashoffset: 0; } }
+    @keyframes lit { 0%, 100% { opacity: 0; } 30% { opacity: 1; } 60% { opacity: 0; } }
+    @keyframes scan { from { stroke-dashoffset: 160; } to { stroke-dashoffset: -1200; } }
+    @media (prefers-reduced-motion: reduce) {
+      .blink, .pulse, .wire, .lit, .scan { animation: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#24344a" stroke-width="1" opacity=".45"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b1420" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#0b1420" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#0b1420" stop-opacity=".35"/>
+    </linearGradient>
+    <clipPath id="type0"><rect x="87.2" y="188" width="0" height="36">
+      <animate attributeName="width" dur="12.6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0198;0.0242;0.0286;0.0329;0.0373;0.0417;0.046;0.0504;0.0548;0.0591;0.0635;0.0679;0.0722;0.0766;0.081;0.0853;0.0897;0.094;0.0984;0.1028;0.1071;0.1115;0.1159;0.1202;0.1246;0.129;0.1333;0.1377;0.1421;0.3056" values="0;0;15.6;31.2;46.8;62.4;78;93.6;109.2;124.8;140.4;156;171.6;187.2;202.8;218.4;234;249.6;265.2;280.8;296.4;312;327.6;343.2;358.8;374.4;390;405.6;421.2;436.8;0"/>
+    </rect></clipPath>
+    <clipPath id="type1"><rect x="87.2" y="188" width="0" height="36">
+      <animate attributeName="width" dur="12.6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3532;0.3575;0.3619;0.3663;0.3706;0.375;0.3794;0.3837;0.3881;0.3925;0.3968;0.4012;0.4056;0.4099;0.4143;0.4187;0.423;0.4274;0.4317;0.4361;0.4405;0.6389" values="0;0;15.6;31.2;46.8;62.4;78;93.6;109.2;124.8;140.4;156;171.6;187.2;202.8;218.4;234;249.6;265.2;280.8;296.4;312;0"/>
+    </rect></clipPath>
+    <clipPath id="type2"><rect x="87.2" y="188" width="0" height="36">
+      <animate attributeName="width" dur="12.6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.6865;0.6909;0.6952;0.6996;0.704;0.7083;0.7127;0.7171;0.7214;0.7258;0.7302;0.7345;0.7389;0.7433;0.7476;0.752;0.7563;0.7607;0.7651;0.7694;0.7738;0.7782;0.7825;0.7869;0.7913;0.7956;0.9722" values="0;0;15.6;31.2;46.8;62.4;78;93.6;109.2;124.8;140.4;156;171.6;187.2;202.8;218.4;234;249.6;265.2;280.8;296.4;312;327.6;343.2;358.8;374.4;390;0"/>
+    </rect></clipPath>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="#0b1420"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#fade)"/>
+  <rect x=".75" y=".75" width="1198.5" height="298.5" rx="13.5" fill="none" stroke="#24344a" stroke-width="1.5"/>
+
+  <text x="56" y="80" class="mono" font-size="18" fill="#4fd1c5">~/higorxyz $ whoami</text>
+  <text x="56" y="156" class="mono" font-size="64" font-weight="700" fill="#edf1f7" textLength="499.2" lengthAdjust="spacingAndGlyphs">Higor Batista</text>
+
+  <text x="56" y="214" class="mono" font-size="26" fill="#8fa1b8" textLength="15.6" lengthAdjust="spacingAndGlyphs">&gt;</text>
+  <text x="87.2" y="214" class="mono" font-size="26" fill="#ff6b35" textLength="436.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#type0)">Software Engineering Student</text>
+  <text x="87.2" y="214" class="mono" font-size="26" fill="#ff6b35" textLength="312" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">Web apps &amp; REST APIs</text>
+  <text x="87.2" y="214" class="mono" font-size="26" fill="#ff6b35" textLength="390" lengthAdjust="spacingAndGlyphs" clip-path="url(#type2)">Going deeper into AI &amp; ML</text>
+  <rect class="blink" x="87.2" y="192" width="8.58" height="26" fill="#ff6b35">
+    <animate attributeName="x" dur="12.6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0198;0.0242;0.0286;0.0329;0.0373;0.0417;0.046;0.0504;0.0548;0.0591;0.0635;0.0679;0.0722;0.0766;0.081;0.0853;0.0897;0.094;0.0984;0.1028;0.1071;0.1115;0.1159;0.1202;0.1246;0.129;0.1333;0.1377;0.1421;0.3056;0.3532;0.3575;0.3619;0.3663;0.3706;0.375;0.3794;0.3837;0.3881;0.3925;0.3968;0.4012;0.4056;0.4099;0.4143;0.4187;0.423;0.4274;0.4317;0.4361;0.4405;0.6389;0.6865;0.6909;0.6952;0.6996;0.704;0.7083;0.7127;0.7171;0.7214;0.7258;0.7302;0.7345;0.7389;0.7433;0.7476;0.752;0.7563;0.7607;0.7651;0.7694;0.7738;0.7782;0.7825;0.7869;0.7913;0.7956;0.9722" values="87.2;87.2;102.8;118.4;134;149.6;165.2;180.8;196.4;212;227.6;243.2;258.8;274.4;290;305.6;321.2;336.8;352.4;368;383.6;399.2;414.8;430.4;446;461.6;477.2;492.8;508.4;524;87.2;87.2;102.8;118.4;134;149.6;165.2;180.8;196.4;212;227.6;243.2;258.8;274.4;290;305.6;321.2;336.8;352.4;368;383.6;399.2;87.2;87.2;102.8;118.4;134;149.6;165.2;180.8;196.4;212;227.6;243.2;258.8;274.4;290;305.6;321.2;336.8;352.4;368;383.6;399.2;414.8;430.4;446;461.6;477.2;87.2"/>
+  </rect>
+
+  <text x="56" y="258" class="mono" font-size="16" fill="#8fa1b8">Software Engineering @ FIAP · 2024–2027</text>
+
+  <g>
+    <rect x="846.6" y="48" width="297.4" height="34" rx="17" fill="#121d2e" stroke="#24344a" stroke-width="1.5"/>
+    <circle class="pulse" cx="866.6" cy="65" r="5" fill="#ff6b35"/>
+    <text x="880.6" y="70" class="mono" font-size="13" fill="#edf1f7" textLength="257.4" lengthAdjust="spacingAndGlyphs">OPEN TO INTERNSHIP / JUNIOR ROLES</text>
+  </g>
+
+  <path d="M 904 168 H 1084" stroke="#24344a" stroke-width="2" fill="none"/>
+  <path d="M 904 168 H 1084" class="wire" stroke="#4fd1c5" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <g>
+    <rect x="844" y="138" width="60" height="60" rx="8" fill="#121d2e" stroke="#24344a" stroke-width="1.5"/>
+    <rect x="844" y="138" width="60" height="60" rx="8" fill="none" stroke="#4fd1c5" stroke-width="1.5" class="lit" style="animation-delay:0s"/>
+    <text x="874" y="173" class="mono" font-size="14" fill="#8fa1b8" text-anchor="middle">web</text>
+  </g>
+  <g>
+    <rect x="964" y="138" width="60" height="60" rx="8" fill="#121d2e" stroke="#24344a" stroke-width="1.5"/>
+    <rect x="964" y="138" width="60" height="60" rx="8" fill="none" stroke="#4fd1c5" stroke-width="1.5" class="lit" style="animation-delay:0.6s"/>
+    <text x="994" y="173" class="mono" font-size="14" fill="#8fa1b8" text-anchor="middle">api</text>
+  </g>
+  <g>
+    <rect x="1084" y="138" width="60" height="60" rx="8" fill="#121d2e" stroke="#24344a" stroke-width="1.5"/>
+    <rect x="1084" y="138" width="60" height="60" rx="8" fill="none" stroke="#4fd1c5" stroke-width="1.5" class="lit" style="animation-delay:1.2s"/>
+    <text x="1114" y="173" class="mono" font-size="14" fill="#8fa1b8" text-anchor="middle">data</text>
+  </g>
+  <text x="994" y="228" class="mono" font-size="13" fill="#8fa1b8" text-anchor="middle">full-stack, end to end</text>
+
+  <path d="M 56 282 H 1144" class="scan" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" fill="none" opacity=".7"/>
+</svg>

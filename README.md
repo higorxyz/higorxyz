@@ -1,23 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=Higor%20Batista&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%"/>
+<a href="https://higorxyz.vercel.app">
+  <img src="assets/header.svg" width="100%" alt="Higor Batista — Software Engineering student at FIAP. Web apps and REST APIs, going deeper into AI and ML. Open to internship and junior roles." />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Full-Stack+Developer;Diving+into+AI+%26+Machine+Learning;Building+things+that+matter.)](https://git.io/typing-svg)
+<br><br>
 
-<br>
-
-<a href="https://higorxyz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/higorbatista"><img src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:dev.higorxyz@gmail.com"><img src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white"></a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-> **Software Engineering student @ FIAP** (6th semester)
-> Full-stack developer, now going deeper into **AI/ML, backend & software architecture**
+<a href="https://higorxyz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff6b35?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://higorxyz.vercel.app/cv/higor-batista-resume-en.pdf"><img src="https://img.shields.io/badge/Resume-121d2e?style=for-the-badge&logo=readthedocs&logoColor=4fd1c5" alt="Resume (PDF)"></a>
+<a href="https://www.linkedin.com/in/higorbatista"><img src="https://img.shields.io/badge/LinkedIn-121d2e?style=for-the-badge&logo=linkedin&logoColor=4fd1c5" alt="LinkedIn"></a>
+<a href="mailto:dev.higorxyz@gmail.com"><img src="https://img.shields.io/badge/Email-121d2e?style=for-the-badge&logo=gmail&logoColor=4fd1c5" alt="Email"></a>
 
 </div>
 
@@ -25,11 +17,112 @@
 
 ## `> whoami`
 
-I'm Higor — a Software Engineering student who likes turning ideas into real software, from a working API to the interface people actually touch.
+Software Engineering student at **FIAP** (6th semester), with hands-on experience building web applications and REST APIs. I work with **Python, C#/.NET, React and data**, while directing my studies toward **AI and Machine Learning**.
 
-My day-to-day is full-stack (**React, Next.js, TypeScript, Node.js, C#/.NET Core**), and I'm currently pushing deeper into **AI/ML, backend architecture and clean API design**.
+I like projects that make me own every layer, from the schema to the screen, and I write up the decisions behind them on my [portfolio](https://higorxyz.vercel.app).
 
-I like projects that force me to own every layer — from schema design to the interface.
+```js
+const higor = {
+  studying:  "Software Engineering @ FIAP (2024–2027)",
+  building:  "web apps + REST APIs",
+  exploring: "AI, ML + data",
+  lookingFor: "internship / junior roles"
+};
+```
+
+---
+
+## `> selected_work`
+
+Each project has a case study with the problem, the technical decisions, the architecture and what I learned.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://higorxyz.vercel.app/projetos/alertasp"><img src="https://higorxyz.vercel.app/projects/alertasp/og.jpg" alt="AlertaSP security dashboard" width="100%"></a>
+
+### AlertaSP
+
+Flood alerts on your daily route, with an LLM that explains incidents to citizens **without letting personal data reach the AI**.
+
+`.NET 9` `ASP.NET Core` `EF Core` `LLM (Groq)` `xUnit`
+
+[Case study](https://higorxyz.vercel.app/projetos/alertasp) · [Code](https://github.com/higorxyz/AlertaSP) · [Video](https://youtu.be/afiyWpdN1nY)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://higorxyz.vercel.app/projetos/telaviva"><img src="https://higorxyz.vercel.app/projects/telaviva/og.jpg" alt="TelaViva home screen" width="100%"></a>
+
+### TelaViva
+
+Movies and TV with **where-to-watch in Brazil**, episode tracking and a watchlist that works offline.
+
+`Next.js` `TypeScript` `TanStack Query` `PostgreSQL` `Firebase Auth` `PWA`
+
+[Case study](https://higorxyz.vercel.app/projetos/telaviva) · [Code](https://github.com/higorxyz/telaviva) · [Live](https://telaviva.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://higorxyz.vercel.app/projetos/ford-vision"><img src="https://higorxyz.vercel.app/projects/ford-vision/og.jpg" alt="Ford Vision command center" width="100%"></a>
+
+### Ford Vision — Cybersecurity
+
+Web platform and API focused on what nobody sees: **authentication, authorization, auditing** and a DevSecOps pipeline.
+
+`Next.js` `TypeScript` `PostgreSQL` `Zod` `JWT` `Semgrep`
+
+[Case study](https://higorxyz.vercel.app/projetos/ford-vision) · [Code](https://github.com/higorxyz/fordCyber) · [Live](https://fordvision-cyber.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://higorxyz.vercel.app/projetos/cleverbudget"><img src="https://higorxyz.vercel.app/projects/cleverbudget/og.jpg" alt="CleverBudget API request and response" width="100%"></a>
+
+### CleverBudget API
+
+Personal finance REST API in **ASP.NET Core 9**, layered, with reports, goals, recurring transactions and backups. The case study has a playground that simulates its endpoints.
+
+`.NET 9` `ASP.NET Core` `EF Core` `PostgreSQL` `JWT + Identity` `xUnit`
+
+[Case study + playground](https://higorxyz.vercel.app/projetos/cleverbudget) · [Code](https://github.com/higorxyz/CleverBudget)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
+
+<a href="https://higorxyz.vercel.app/projetos/ecotrack"><img src="https://higorxyz.vercel.app/projects/ecotrack/og.jpg" alt="EcoTrack building manager dashboard" width="60%"></a>
+
+### EcoTrack
+
+Building energy use **in kWh and in reais**, with the building drawn window by window and a demo that needs no sign-up.
+
+`React 18` `Vite` `Firebase` `Chart.js` `Tailwind CSS` `Vitest`
+
+[Case study](https://higorxyz.vercel.app/projetos/ecotrack) · [Code](https://github.com/higorxyz/ecoTrack) · [Live demo](https://ecotrack1.vercel.app)
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> recently_active`
+
+Updated every day by a [GitHub Action](.github/workflows/recent-activity.yml).
+
+<!-- recent-activity:start -->
+- [**portfolio**](https://github.com/higorxyz/portfolio) · `JavaScript` · last push Nov 29, 2026 · [live](https://higorxyz.vercel.app)
+- [**ecoTrack**](https://github.com/higorxyz/ecoTrack) · `JavaScript` · last push Nov 28, 2026 · [live](https://ecotrack1.vercel.app)
+- [**telaviva**](https://github.com/higorxyz/telaviva) · `TypeScript` · last push Nov 27, 2026 · [live](https://telaviva.vercel.app)
+- [**AlertaSP**](https://github.com/higorxyz/AlertaSP) · `C#` · last push Nov 18, 2026
+- [**fordCyber**](https://github.com/higorxyz/fordCyber) · `TypeScript` · last push Sep 28, 2026 · [live](https://fordvision-cyber.vercel.app)
+<!-- recent-activity:end -->
 
 ---
 
@@ -37,126 +130,43 @@ I like projects that force me to own every layer — from schema design to the i
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cs,ts,js,java,cpp&perline=6" />
+<img src="https://skillicons.dev/icons?i=py,cs,ts,js&perline=4" alt="Python, C#, TypeScript, JavaScript" />
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,react,nextjs,tailwind&perline=5" />
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,react,nextjs,vite,tailwind&perline=6" alt=".NET, Node.js, React, Next.js, Vite, Tailwind CSS" />
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=postgresql,sqlite,firebase,redis,docker,git,github&perline=7" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase&perline=5" alt="PostgreSQL, MySQL, MongoDB, SQLite, Firebase" />
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=git,githubactions,docker&perline=3" alt="Git, GitHub Actions, Docker" />
 
 </div>
 
 ---
 
-## `> selected_work`
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### `CleverBudget`
-
-Personal finance API built around **Clean Architecture**, authentication and modern backend practices.
-
-**C# · ASP.NET Core 9 · JWT · EF Core · SQLite · Docker**
-
-<br>
-
-<a href="https://github.com/higorxyz/CleverBudget"><img src="https://img.shields.io/badge/VIEW%20PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=white"></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### `REORBITA`
-
-Predictive satellite operations platform combining **APIs, telemetry, security and predictive systems** — built as a FIAP Global Solution challenge.
-
-**C# · ASP.NET Core · REST API · Security**
-
-<br>
-
-<a href="https://github.com/higorxyz/reorbitaAPI"><img src="https://img.shields.io/badge/VIEW%20PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=white"></a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### `TelaViva`
-
-Movie discovery platform focused on **performance, UX and software quality**.
-
-**React · React Query · Tailwind · Testing · TMDB**
-
-<br>
-
-<a href="https://github.com/higorxyz/telaviva"><img src="https://img.shields.io/badge/VIEW%20PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=white"></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### `EcoTrack`
-
-Energy monitoring platform combining dashboards, authentication and data visualization.
-
-**React · Firebase · Firestore · Chart.js**
-
-<br>
-
-<a href="https://github.com/higorxyz/ecoTrack"><img src="https://img.shields.io/badge/VIEW%20PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://ecotrack1.vercel.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-161616?style=for-the-badge&logo=vercel&logoColor=white"></a>
-
-</td>
-
-</tr>
-</table>
-
-
----
-
-## `> currently`
-
-```text
-AI / Machine Learning   [###############---]
-Python                  [################--]
-Backend Engineering     [#################-]
-Software Architecture   [##############----]
-```
+## `> contributions`
 
 <div align="center">
 
-**Learning → Building → Breaking → Improving**
-
-</div>
-
----
-
-## `> github`
-
-<div align="center">
-
-<a href="https://github.com/higorxyz?tab=repositories"><img src="https://img.shields.io/badge/21%2B%20PUBLIC%20REPOSITORIES-161616?style=for-the-badge&logo=github&logoColor=white"></a>
-
-<br><br>
-
-<a href="https://github.com/higorxyz"><img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-A855F7?style=for-the-badge&logo=github&logoColor=white"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/higorxyz/higorxyz/output/profile-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/higorxyz/higorxyz/output/profile-3d-light.svg" />
+  <img alt="3D contribution calendar with commit, pull request, issue and review stats and the languages I use most" src="https://raw.githubusercontent.com/higorxyz/higorxyz/output/profile-3d-light.svg" width="100%" />
+</picture>
 
 <br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/higorxyz/higorxyz/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/higorxyz/higorxyz/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution grid snake animation" src="https://raw.githubusercontent.com/higorxyz/higorxyz/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my contribution grid" src="https://raw.githubusercontent.com/higorxyz/higorxyz/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
+
+<sub>Both regenerate every day from my contribution graph.</sub>
 
 </div>
 
@@ -166,12 +176,8 @@ Software Architecture   [##############----]
 
 ### Let's build something useful.
 
-<a href="https://higorxyz.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-A855F7?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/higorbatista"><img src="https://img.shields.io/badge/LINKEDIN-161616?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:dev.higorxyz@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161616?style=for-the-badge&logo=gmail&logoColor=white"></a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%"/>
+<a href="https://higorxyz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff6b35?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/higorbatista"><img src="https://img.shields.io/badge/LinkedIn-121d2e?style=for-the-badge&logo=linkedin&logoColor=4fd1c5" alt="LinkedIn"></a>
+<a href="mailto:dev.higorxyz@gmail.com"><img src="https://img.shields.io/badge/Email-121d2e?style=for-the-badge&logo=gmail&logoColor=4fd1c5" alt="Email"></a>
 
 </div>

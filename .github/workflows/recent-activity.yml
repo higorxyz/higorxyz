@@ -1,0 +1,33 @@
+# Keeps the "recently active" table in README.md current. Commits only when
+# the table actually changed. Pushes made with GITHUB_TOKEN don't trigger
+# other workflows, so this can't loop.
+
+name: recent activity
+
+on:
+  schedule:
+    - cron: "30 6 * * *" # 03:30 in Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: node --test scripts/*.test.mjs
+      - run: node scripts/recent-activity.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update recent activity"
+          git push
