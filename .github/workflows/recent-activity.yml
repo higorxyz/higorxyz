@@ -1,6 +1,7 @@
 # Keeps the "recently active" table in README.md current. Commits only when
 # the table actually changed. Pushes made with GITHUB_TOKEN don't trigger
-# other workflows, so this can't loop.
+# other workflows, so this can't loop. Commits are authored as me so the
+# repo has no bot contributors.
 
 name: recent activity
 
@@ -27,7 +28,7 @@ jobs:
             echo "No changes."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Higor Batista"
+          git config user.email "161776354+higorxyz@users.noreply.github.com"
           git commit -am "chore: update recent activity"
           git push
