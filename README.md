@@ -117,8 +117,8 @@ Building energy use **in kWh and in reais**, with the building drawn window by w
 Updated every day by a [GitHub Action](.github/workflows/recent-activity.yml).
 
 <!-- recent-activity:start -->
+- [**telaviva**](https://github.com/higorxyz/telaviva) · Movies and TV with where-to-watch in Brazil, episode tracking and a watchlist that works offline. Next.js + PostgreSQL. · `TypeScript` · last push Dec 8, 2026 · [live](https://telaviva.vercel.app)
 - [**portfolio**](https://github.com/higorxyz/portfolio) · My portfolio: project case studies, a CleverBudget API playground and a resume viewer. React + Vite. · `JavaScript` · last push Dec 7, 2026 · [live](https://higorxyz.vercel.app)
-- [**telaviva**](https://github.com/higorxyz/telaviva) · Movies and TV with where-to-watch in Brazil, episode tracking and a watchlist that works offline. Next.js + PostgreSQL. · `TypeScript` · last push Dec 7, 2026 · [live](https://telaviva.vercel.app)
 - [**ecoTrack**](https://github.com/higorxyz/ecoTrack) · Building energy use in kWh and in reais, with a demo that needs no sign-up. React, Firebase and Chart.js. · `JavaScript` · last push Dec 7, 2026 · [live](https://ecotrack1.vercel.app)
 - [**CleverBudget**](https://github.com/higorxyz/CleverBudget) · Personal finance REST API in ASP.NET Core 9, layered, with reports, goals, recurring transactions and backups. · `C#` · last push Dec 2, 2026
 - [**AlertaSP**](https://github.com/higorxyz/AlertaSP) · Flood alerts on your daily route, with an LLM that explains incidents without receiving personal data. ASP.NET Core 9. · `C#` · last push Nov 18, 2026
